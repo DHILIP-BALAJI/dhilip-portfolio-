@@ -1,0 +1,67 @@
+export const projects = [
+  {
+    id: 1,
+    title: "Smart Health Monitoring System",
+    year: "2023",
+    description:
+      "Designed to detect SpO2 levels using the MAX30102 sensor and provide real-time health monitoring.",
+    tech: ["Arduino Uno", "MAX30102 Sensor"],
+    gradient: "from-violet-600/40 to-purple-900/40",
+    accent: "#8B5CF6",
+    github: "#",
+    demo: "#",
+    imageLabel: "Health",
+  },
+  {
+    id: 2,
+    title: "Data Dissemination for Traffic Prevention in VANET Using Access Point",
+    year: "2024",
+    description:
+      "Focused on improving traffic flow in vehicular ad hoc networks using access points and simulation.",
+    tech: ["NS2"],
+    gradient: "from-cyan-600/40 to-blue-900/40",
+    accent: "#06B6D4",
+    github: "https://github.com/DHILIP-BALAJI/Data-Dissemination-for-Traffic-Prevention-in-VANET",
+    demo: "#",
+    imageLabel: "VANET",
+  },
+  {
+    id: 3,
+    title: "Smart Campus Cleanliness Management System",
+    year: "2024",
+    description:
+      "Developed a digital solution for campus cleanliness management with real-time monitoring and proactive maintenance.",
+    tech: ["Web Application"],
+    gradient: "from-emerald-600/40 to-teal-900/40",
+    accent: "#10B981",
+    github: "#",
+    demo: "#",
+    imageLabel: "Campus",
+  },
+  {
+    id: 4,
+    title: "Food Freshness & Expiry Detecting Using Deep Learning",
+    year: "2025",
+    description:
+      "A deep learning system designed to analyze food items, detect freshness level, and predict expiry stages from image data.",
+    tech: ["Python", "TensorFlow", "OpenCV", "Deep Learning"],
+    gradient: "from-amber-600/40 to-orange-950/40",
+    accent: "#F59E0B",
+    github: "https://github.com/DHILIP-BALAJI/freshsense-app",
+    demo: "#",
+    imageLabel: "Freshness",
+  },
+  {
+    id: 5,
+    title: "ROI Groups E-Commerce Platform",
+    year: "2025",
+    description:
+      "A modern, responsive e-commerce web application featuring intuitive product browsing, shopping cart, and secure checkout flow.",
+    tech: ["React", "Tailwind CSS", "Node.js", "SQL"],
+    gradient: "from-rose-600/40 to-pink-950/40",
+    accent: "#EC4899",
+    github: "https://github.com/DHILIP-BALAJI/rois-ecom",
+    demo: "#",
+    imageLabel: "E-Commerce",
+  },
+];

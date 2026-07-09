@@ -1,0 +1,4 @@
+// Place profile image here as profile.jpg or profile.png
+// Then import it in Hero.jsx: import profileImg from "../../assets/profile.jpg";
+
+export {};
